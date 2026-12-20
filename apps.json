@@ -20,6 +20,27 @@
       "md5": "aa73d407f1c83add6587888558994abf",
       "version": "0.7.1-zynaps-wide",
       "previous_versions": []
+    },
+    {
+      "uuid": "9b67f9c9-a14d-4c28-9c46-78f0546c953b",
+      "name": "Nemesis",
+      "description": "Arcade emulator for ST and STE. Requires your own MAME nemesis.zip (World parent). Prepare /NEMESIS/NEMESIS.DAT on SD before launch. First SD release, physical SD startup pending verification. <a href=\"https://github.com/galvanoid/nemesis-sidecart#installation\">Setup tool and instructions</a>",
+      "image": "",
+      "tags": [
+        "Game",
+        "Emulator",
+        "Original files required"
+      ],
+      "devices": [
+        "ST",
+        "STE",
+        "MegaST",
+        "MegaSTE"
+      ],
+      "binary": "https://github.com/galvanoid/nemesis-sidecart/releases/download/v0.3.0/NEMESIS.UF2",
+      "md5": "a9479763b348d17db42dd997095e98fb",
+      "version": "0.3.0-nemesis",
+      "previous_versions": []
     }
   ]
 }
